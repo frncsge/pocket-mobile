@@ -9,7 +9,7 @@ export default function TransactionsScreen() {
   const first = transactions[0];
   return (
     <View style={styles.screen}>
-      <Text style={styles.title}>Transactions — Developer 2</Text>
+      <Text style={styles.title}>Transactions — Amoncio</Text>
       <Text style={styles.text}>{transactions.length} transactions available</Text>
       <Link href="/add-transaction" style={styles.link}>Open add transaction</Link>
       {first && <Link href={{ pathname: '/transaction/[id]', params: { id: first.id } }} style={styles.link}>Open sample transaction</Link>}
