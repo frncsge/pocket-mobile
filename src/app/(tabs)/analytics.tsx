@@ -7,7 +7,7 @@ export default function AnalyticsScreen() {
   const transactions = useTransactionStore((state) => state.transactions);
   return (
     <View style={styles.screen}>
-      <Text style={styles.title}>Analytics — Developer 3</Text>
+      <Text style={styles.title}>Analytics — Assigned to Jan</Text>
       <Text style={styles.text}>{transactions.length} transactions available</Text>
     </View>
   );
